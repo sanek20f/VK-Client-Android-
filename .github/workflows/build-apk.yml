@@ -26,8 +26,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Unzip project
-        run: unzip -o VK-Client-Android-source.zip -d project
-
+        run: unzip run: unzip -o 'VK-Client-Android-source(1).zip' -d project
       - name: Build APK
         working-directory: project
         run: gradle assembleDebug
